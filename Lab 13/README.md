@@ -714,31 +714,5 @@ Finally, the conceptual section explains CNN inductive biases, ViT behavior in s
 
 **Overall, this laboratory provides practical and theoretical understanding of the differences between CNNs and Vision Transformers in computer vision.**
 
-# 17. Submission Checklist
-
-- [ ] Personal registration digits correctly applied.
-- [ ] Random seed set to 36.
-- [ ] CIFAR-10 dataset downloaded.
-- [ ] Four required classes selected.
-- [ ] 2,000 training images prepared.
-- [ ] 500 test images prepared.
-- [ ] Three-layer CNN implemented.
-- [ ] Mini-ViT implemented.
-- [ ] Patch size set to 4 × 4.
-- [ ] Embedding dimension set to 32.
-- [ ] Two Transformer Encoder blocks implemented.
-- [ ] Two attention heads implemented.
-- [ ] Both models trained for 10 epochs.
-- [ ] Patch-shuffled test dataset created.
-- [ ] Original and shuffled test evaluations completed.
-- [ ] Trainable parameters calculated.
-- [ ] Training times measured.
-- [ ] Required comparison table generated.
-- [ ] Training graphs generated.
-- [ ] Part 2 handwritten calculations completed.
-- [ ] All four Part 3 questions answered.
-- [ ] Notebook and README.md prepared.
-
----
 
 **End of Lab 13 – Vision Transformer (ViT) vs. CNN**
